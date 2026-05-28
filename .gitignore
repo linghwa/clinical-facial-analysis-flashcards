@@ -3,9 +3,12 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Data (user progress)
+# User data (never commit your personal progress)
 flashcards.json
 *.json.tmp
+
+# But we do commit seed data for new deployments
+!seed_data.json
 
 # OS / editor
 .DS_Store

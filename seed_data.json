@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "f76bfead-1115-41e8-b6b0-6b3630b8d767",
+      "front": "Frankfort horizontal plane",
+      "back": "Standard reference plane in facial analysis: line from the superior margin of the external auditory canal to the inferior orbital rim (porion to orbitale).",
+      "tags": [
+        "analysis",
+        "reference-planes"
+      ],
+      "created": "2026-05-27T12:06:24",
+      "last_reviewed": null,
+      "interval_days": 1,
+      "ease": 2.5,
+      "reviews": 0
+    },
+    {
+      "id": "2878427f-3114-4ac2-87bf-a880607f7367",
+      "front": "Facial thirds",
+      "back": "The face is classically divided into three equal vertical thirds: trichion to glabella, glabella to subnasale, and subnasale to menton.",
+      "tags": [
+        "proportions",
+        "analysis"
+      ],
+      "created": "2026-05-27T12:06:24",
+      "last_reviewed": null,
+      "interval_days": 1,
+      "ease": 2.5,
+      "reviews": 0
+    },
+    {
+      "id": "9bcc73fe-feb1-4a7b-839a-83db7e91930d",
+      "front": "Negative vector",
+      "back": "In periorbital analysis: the anterior cornea lies anterior to the infraorbital rim (globe prominence). Often associated with higher risk of lower lid malposition after blepharoplasty.",
+      "tags": [
+        "periorbital",
+        "vector"
+      ],
+      "created": "2026-05-27T12:06:24",
+      "last_reviewed": null,
+      "interval_days": 1,
+      "ease": 2.5,
+      "reviews": 0
+    },
+    {
+      "id": "6196f9ff-e5a5-4fb7-96de-50f91754bd4f",
+      "front": "Positive canthal tilt",
+      "back": "The lateral canthus is positioned slightly superior to the medial canthus. Desirable youthful aesthetic; negative tilt can appear tired or aged.",
+      "tags": [
+        "periorbital",
+        "canthus"
+      ],
+      "created": "2026-05-27T12:06:24",
+      "last_reviewed": null,
+      "interval_days": 1,
+      "ease": 2.5,
+      "reviews": 0
+    },
+    {
+      "id": "c05bb6b8-6922-45d8-9849-7b44320f21bf",
+      "front": "Nasolabial angle",
+      "back": "Angle formed by the columella and the upper lip. Ideal range often cited 90\u2013110\u00b0 in males, 100\u2013120\u00b0 in females (varies by ethnicity and preference).",
+      "tags": [
+        "nasal",
+        "analysis"
+      ],
+      "created": "2026-05-27T12:06:24",
+      "last_reviewed": null,
+      "interval_days": 1,
+      "ease": 2.5,
+      "reviews": 0
+    },
+    {
+      "id": "5c515c34-f11d-45a7-beb1-3d2aebd8303e",
+      "front": "Alar-columellar relationship",
+      "back": "The ideal relationship where the columella shows a slight arc below the alar rim on lateral view (2\u20133 mm). Important in rhinoplasty assessment.",
+      "tags": [
+        "nasal",
+        "rhinoplasty"
+      ],
+      "created": "2026-05-27T12:06:24",
+      "last_reviewed": null,
+      "interval_days": 1,
+      "ease": 2.5,
+      "reviews": 0
+    },
+    {
+      "id": "ba169c0a-7830-45b9-b991-90289e8d119b",
+      "front": "Midface vector",
+      "back": "Assessment of maxillary projection relative to the globe. Negative midface vector contributes to tear trough deformity and aged appearance.",
+      "tags": [
+        "midface",
+        "vector"
+      ],
+      "created": "2026-05-27T12:06:24",
+      "last_reviewed": null,
+      "interval_days": 1,
+      "ease": 2.5,
+      "reviews": 0
+    },
+    {
+      "id": "45215bdd-bd6f-4972-bdbf-15ca77b88ee5",
+      "front": "Brow position",
+      "back": "Ideal female brow: tail of brow lies above the lateral canthus and supraorbital rim; head begins at the medial canthus line. Ptosis or hooding alters perceived eye shape.",
+      "tags": [
+        "brow",
+        "periorbital"
+      ],
+      "created": "2026-05-27T12:06:24",
+      "last_reviewed": null,
+      "interval_days": 1,
+      "ease": 2.5,
+      "reviews": 0
+    },
+    {
+      "id": "15a4fefe-3cdc-4e93-a7b7-de41f74a95d4",
+      "front": "Scleral show",
+      "back": "Visible sclera between the lower lid margin and the limbus in primary gaze. May indicate lower lid laxity, negative vector, or post-blepharoplasty retraction.",
+      "tags": [
+        "periorbital",
+        "lid"
+      ],
+      "created": "2026-05-27T12:06:24",
+      "last_reviewed": null,
+      "interval_days": 1,
+      "ease": 2.5,
+      "reviews": 0
+    },
+    {
+      "id": "458fc1f9-1f9d-4d3b-a4c4-5fa021292ff6",
+      "front": "Marionette lines",
+      "back": "Vertical creases extending from the oral commissures downward along the chin. Result from volume loss, ptosis of soft tissue, and mandibular ligament.",
+      "tags": [
+        "lower-face",
+        "aging"
+      ],
+      "created": "2026-05-27T12:06:24",
+      "last_reviewed": null,
+      "interval_days": 1,
+      "ease": 2.5,
+      "reviews": 0
+    },
+    {
+      "id": "e47107ff-4418-499d-8119-5842185b2ecd",
+      "front": "Negative vector test",
+      "back": "A test definition for the vector concept",
+      "tags": [
+        "periorbital",
+        "vector"
+      ],
+      "created": "2026-05-27T12:06:29",
+      "last_reviewed": null,
+      "interval_days": 1,
+      "ease": 2.5,
+      "reviews": 0
+    }
+  ]
+}
